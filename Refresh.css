@@ -1,0 +1,52 @@
+body {
+    background-color: #fadae9;
+    color: white;
+    font-family: Lucida Sans;
+}
+
+table {
+    background-color: #feb5da;
+    border-radius: 20px;
+    padding: 2%;
+    width: 95%;
+    
+}
+
+h1 {
+    text-align: center;
+    font-family: Verdana;
+}
+
+.navigation_panel {
+    background-color: #f186bc;
+    padding: 0%;
+    color: #c6347d;
+}
+
+.pink_flower {
+    height: 40px;
+    width: 100px;
+    text-align: center;
+}
+
+hr {
+    width: 100%;
+    color: #c6347d;
+    size: 2px;
+}
+
+a:link {
+    color: white;
+}
+
+a:hover {
+    color: #e675ad;
+}
+
+a:active {
+    color: #c6347d;
+}
+
+a:visited {
+    color: #c6347d;
+}
